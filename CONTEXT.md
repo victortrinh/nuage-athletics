@@ -7,7 +7,7 @@ be read, and `docs/adr/` for the decisions behind the answers below.
 
 Nuage Athletics is a single-SKU Canadian apparel brand: one long-sleeve shirt,
 two fits (classic, crop) × seven sizes (XXS–XXL) = 14 variants. Designed in
-Quebec, manufactured in China. First drop fall 2026. Four founders, no
+Quebec, manufactured in China. First drop spring 2027. Four founders, no
 incorporated entity yet — see ADR-0001.
 
 ## The entity (as of this writing)
@@ -44,7 +44,7 @@ describes a design this repo no longer has.
 1. **`COMMERCE_ENABLED`** (`wrangler.toml` `[vars]`, currently `"false"`) — the
    public switch. Off: the home page renders the drop announcement, no
    photography, no price, no buy band. On: everyone gets the real buy flow.
-   This is the flag that actually gates selling; the "fall 2026" copy on the
+   This is the flag that actually gates selling; the "spring 2027" copy on the
    home page is independent marketing text and does not, by itself, do
    anything (see the comment at `src/lib/commerce/index.ts:20-24`).
 2. **Founder preview** (`PREVIEW_PASSWORD`, a secret) — a per-visitor override.

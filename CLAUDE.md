@@ -5,7 +5,7 @@ Context for AI assistants working in this repo. Read before changing anything.
 ## What this is
 
 Landing page + email capture for a single-SKU Canadian apparel brand. First drop
-fall 2026. Commerce is scaffolded behind an adapter but not wired to any page.
+spring 2027. Commerce is scaffolded behind an adapter but not wired to any page.
 
 **Stack:** Astro 7 (static output + SSR endpoints) · React islands (shadcn/ui on
 React Aria Components) · Tailwind 4 · Cloudflare Workers · D1 · Resend ·

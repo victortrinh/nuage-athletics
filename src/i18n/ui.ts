@@ -188,7 +188,7 @@ export const UI: Record<Locale, Dict> = {
   'fr-CA': {
     brand: 'Nuage Athletics',
     tagline: 'Vêtements de sport, sans le plastique.',
-    dropLine: 'Première sortie à l’automne 2026. Inscrivez-vous pour être averti dès sa disponibilité.',
+    dropLine: 'Première sortie au printemps 2027. Inscrivez-vous pour être averti dès sa disponibilité.',
     ogImageAlt:
       'Le chandail à manches longues 01 de Nuage Athletics, coupe classique, à plat sur fond clair.',
     emailLabel: 'Courriel',
@@ -233,7 +233,7 @@ export const UI: Record<Locale, Dict> = {
     mailIgnore: "Si cette inscription ne vient pas de vous, ignorez ce courriel.",
     mailUnsub: 'Se désabonner',
     dropAnnounceFirst: 'PREMIÈRE SORTIE',
-    dropAnnounceAvailability: 'DISPONIBLE AUTOMNE 2026',
+    dropAnnounceAvailability: 'DISPONIBLE PRINTEMPS 2027',
     productDetails: 'Détails',
     productGalleryLabel: 'Images du produit',
     productSizeLabel: 'Taille',
@@ -283,7 +283,7 @@ export const UI: Record<Locale, Dict> = {
   'en-CA': {
     brand: 'Nuage Athletics',
     tagline: 'Athletic wear, without the plastic.',
-    dropLine: 'First drop, fall 2026. Sign up now to get notified the moment it’s available.',
+    dropLine: 'First drop, spring 2027. Sign up now to get notified the moment it’s available.',
     ogImageAlt:
       'Nuage Athletics Long Sleeve 01, classic fit, laid flat on a light background.',
     emailLabel: 'Email',
@@ -327,7 +327,7 @@ export const UI: Record<Locale, Dict> = {
     mailIgnore: "If this signup wasn't you, ignore this email.",
     mailUnsub: 'Unsubscribe',
     dropAnnounceFirst: 'FIRST DROP',
-    dropAnnounceAvailability: 'AVAILABLE FALL 2026',
+    dropAnnounceAvailability: 'AVAILABLE SPRING 2027',
     productDetails: 'Details',
     productGalleryLabel: 'Product images',
     productSizeLabel: 'Size',

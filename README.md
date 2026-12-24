@@ -1,6 +1,6 @@
 # Nuage Athletics
 
-Landing page + email capture for the fall 2026 drop. Commerce is stubbed behind an
+Landing page + email capture for the spring 2027 drop. Commerce is stubbed behind an
 adapter interface and not wired to any page yet.
 
 **Stack:** Astro 7 (static + SSR endpoints) · React islands · Tailwind 4 ·
