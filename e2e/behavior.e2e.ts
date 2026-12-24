@@ -739,7 +739,7 @@ test('nav drawer panel does not slide under prefers-reduced-motion', async ({ pa
 test.describe('founder preview', () => {
   test('the public sees the drop announcement and no buy band', async ({ page }) => {
     await page.goto(ROUTES.home['fr-CA'])
-    await expect(page.getByText(/DISPONIBLE AUTOMNE 2026/)).toBeVisible()
+    await expect(page.getByText(/DISPONIBLE PRINTEMPS 2027/)).toBeVisible()
     await expect(page.getByRole('button', { name: 'Ajouter au panier', exact: true })).toHaveCount(0)
     // Same gate as the buy band itself — see Base.astro's `canBuy`.
     await expect(page.getByRole('link', { name: 'Panier', exact: true })).toHaveCount(0)
@@ -760,7 +760,7 @@ test.describe('founder preview', () => {
     expect(response?.headers()['cache-control']).toBe('private, no-store')
 
     await expect(page.getByRole('button', { name: 'Ajouter au panier', exact: true })).toBeVisible()
-    await expect(page.getByText(/DISPONIBLE AUTOMNE 2026/)).toHaveCount(0)
+    await expect(page.getByText(/DISPONIBLE PRINTEMPS 2027/)).toHaveCount(0)
 
     // And back out again, without clearing cookies by hand.
     await page.goto(`${ROUTES.home['fr-CA']}?preview=`)

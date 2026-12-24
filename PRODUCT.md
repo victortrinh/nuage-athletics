@@ -19,7 +19,7 @@ Nuage Athletics sells one garment: a long-sleeve shirt in 50% merino wool,
 50% modal, in two fits (classic, crop) and seven sizes (XXS–XXL). The site is
 a pre-drop announcement plus CASL-compliant email capture today, and the buy
 flow (fit × size → Shopify cart → Shopify hosted checkout) once commerce is
-switched on. First drop fall 2026. Success before launch is confirmed
+switched on. First drop spring 2027. Success before launch is confirmed
 subscribers; after launch it is completed orders.
 
 ## Positioning
